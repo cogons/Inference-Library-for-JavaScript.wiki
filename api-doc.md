@@ -6,9 +6,9 @@
 
 str \<String\>: "CPU" || "GPU"
 
-#### 2. Bagua.version()
+#### 2. Bagua.version
 
-Returns a string describing the version of the underlying Bagua runtime.
+The property is a string describing the version of the underlying Bagua runtime.
 
 # Class: Predictor
 
@@ -86,25 +86,25 @@ Returns a new Tensor object with img file wrapped in.
 
 Returns a new Tensor object.
 
-#### 3. tensor.shape()
+#### 3. tensor.shape
 
-Returns a array of tensor dimensions.
+The property is a array of tensor dimensions.
 
-#### 4. tensor.size()
+#### 4. tensor.size
 
-Returns number of elements in the array.
+The property is number of elements in the array.
 
-#### 5. tensor.ndim()
+#### 5. tensor.ndim
 
-Returns the number of dimensions of this array.
+The property is the number of dimensions of this array.
 
-#### 6. tensor.dtype()
+#### 6. tensor.dtype
 
-Returns the datatype of the tensor.
+The property is the datatype of the tensor.
 
-#### 7. tensor.data()
+#### 7. tensor.data
 
-Returns the array of data of tensor.
+The property is the array of data of tensor.
 
 ---
 
@@ -142,9 +142,13 @@ Returns a new Image object.
 
 Returns a new Image object.
 
-#### 3. tf.setShape()
+#### 3. tf.setShape(arr)
 
-#### 4. tf.setMean()
+- arr <Array>
+
+#### 4. tf.setMean(arr)
+
+- arr <Array>
 
 #### 5. tf.setScale()
 
