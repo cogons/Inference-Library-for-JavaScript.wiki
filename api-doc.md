@@ -50,7 +50,17 @@ Returns a new Model object.
 
 - opt \<Object\>
 
-Returns a new Model object.
+example:
+
+```
+var opt = {
+     input: [224,224,3],
+     json:"../model-zoo/mxnet/inception/Inception-BN-symbol.json",
+     params:"../model-zoo/mxnet/inception/Inception-BN-0126.params"
+ }
+```
+
+Returns a new Model object imported from other DL framework model.
 
 #### 3. model.export(path)
 
