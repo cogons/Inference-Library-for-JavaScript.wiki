@@ -10,29 +10,29 @@ str \<String\>: "CPU" || "GPU"
 
 Returns a string describing the version of the underlying Bagua runtime.
 
-# Class: Executor
+# Class: Predictor
 
-#### 1. new Executor(model)
+#### 1. new Predictor(model)
 
 - model \<Model\>
 
 Returns a new Executor object.
 
-#### 2. exec.runSync(blob)
+#### 2. predictor.runSync(tensor)
 
-- blob \<Blob\>
+- tensor \<Tensor\>
 
 Synchronous version of exec.run()
 
-Returns a new Blob object as output.
+Returns a new Tensor object as output.
 
-#### 3. exec.run(blob,callback)
+#### 3. predictor.run(tensor,callback)
 
-- blob \<Blob\>
+- tensor \<Tensor\>
 
 - callback \<Function\>
 
-#### 4. exec.close()
+#### 4. predictor.close()
 
 Returns true if the executor is successfully closed, else returns false.
 
@@ -68,43 +68,43 @@ Returns a new Model object imported from other DL framework model.
 
 Returns true if the model is successfully saved, else returns false.
 
-# Class: Blob
+# Class: Tensor
 
 Provide a unified wrapped data Object.
 
-#### 1. new Blob(img)
+#### 1. new Tensor(img)
 
 - img \<Image\>
 
-Returns a new Blob object with img file wrapped in.
+Returns a new Tensor object with img file wrapped in.
 
-#### 2. new Blob(array,shape)
+#### 2. new Tensor(array,shape)
 
 - array \<Array\>
 
 - shape \<Shape\>
 
-Returns a new Blob object.
+Returns a new Tensor object.
 
-#### 3. blob.shape()
+#### 3. tensor.shape()
 
-Returns a array of blob dimensions.
+Returns a array of tensor dimensions.
 
-#### 4. blob.size()
+#### 4. tensor.size()
 
 Returns number of elements in the array.
 
-#### 5. blob.ndim()
+#### 5. tensor.ndim()
 
 Returns the number of dimensions of this array.
 
-#### 6. blob.dtype()
+#### 6. tensor.dtype()
 
-Returns the datatype of the blob.
+Returns the datatype of the tensor.
 
-#### 7. blob.data()
+#### 7. tensor.data()
 
-Returns the array of data of blob. (?)
+Returns the array of data of tensor. (?)
 
 ---
 
