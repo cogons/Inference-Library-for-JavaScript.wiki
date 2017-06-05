@@ -82,7 +82,7 @@ Returns a new Tensor object with img file wrapped in.
 
 - array \<Array\>
 
-- shape \<Shape\>
+- shape \<Array\>
 
 Returns a new Tensor object.
 
@@ -104,7 +104,7 @@ Returns the datatype of the tensor.
 
 #### 7. tensor.data()
 
-Returns the array of data of tensor. (?)
+Returns the array of data of tensor.
 
 ---
 
