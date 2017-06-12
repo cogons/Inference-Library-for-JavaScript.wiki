@@ -18,23 +18,11 @@ The property is a string describing the version of the underlying Bagua runtime.
 
 Returns a new Executor object.
 
-#### 2. predictor.runSync(tensor)
-
-- tensor \<Tensor\>
-
-Synchronous version of exec.run()
-
-Returns a new Tensor object as output.
-
-#### 3. predictor.run(tensor,callback)
+#### 2. predictor.run(tensor,callback)
 
 - tensor \<Tensor\>
 
 - callback \<Function\>
-
-#### 4. predictor.close()
-
-Returns true if the executor is successfully closed, else returns false.
 
 # Class: Model
 
@@ -46,7 +34,9 @@ Provide a unified wrapped model Object for all kinds of DL framework models.
 
 Returns a new Model object.
 
-#### 2. Class Method: Model.import(opt)
+#### 2. Class Method: Model.import(type,opt)
+
+- type \<string\>: "tensorflow" | "caffe" | "mxnet"
 
 - opt \<Object\>
 
@@ -130,7 +120,7 @@ Returns a new Image object.
 
 #### 4. Class Method: Image.waitKey()
 
-#### 5. Class Method: image.rectangle(arr)
+#### 5. image.rectangle(arr)
 
 # Class: Transformer
 
