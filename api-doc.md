@@ -38,13 +38,12 @@ Returns a new Model object.
 
 - parameters \<Object\>
 
-	- input_shape <Array>
-	
-	- def_file <string> | <Buffer>
-	
-	- params_file <string> | <Buffer>
-
-	- mean <string> | <Buffer> | <Array>
+```
+- input_shape <Array>	
+- def_file <string> | <Buffer>	
+- params_file <string> | <Buffer>
+- mean <string> | <Buffer> | <Array>
+```
 
 - type \<string\>: "tensorflow" | "caffe" | "mxnet"
 
