@@ -115,7 +115,7 @@ The property is the array of data of tensor.
 
 # cv Module
 
-# Class: Image
+# Class: Image (v1)
 
 #### 1. new Image(path)
 
@@ -161,7 +161,7 @@ Returns a new Image object.
 
 ---
 
-# Class: Image
+# Class: Image  (v2: chain-like)
 
 #### 1. new Image(path)
 
