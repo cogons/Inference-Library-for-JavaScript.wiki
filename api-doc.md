@@ -30,33 +30,49 @@ Provide a unified wrapped model Object for all kinds of DL framework models.
 
 #### 1. Class Method: Model.load(path)
 
-- path \<string\>
+- path \<string\> |\<Buffer\>
 
 Returns a new Model object.
 
-#### 2. Class Method: Model.import(type,opt)
+#### 2. Class Method: Model.import(parameters,[type])
+
+- parameters \<Object\>
+
+	- input_shape <Array>
+	
+	- def_file <string> | <Buffer>
+	
+	- params_file <string> | <Buffer>
+
+	- mean <string> | <Buffer> | <Array>
 
 - type \<string\>: "tensorflow" | "caffe" | "mxnet"
-
-- opt \<Object\>
 
 example:
 
 ```
-var opt = {
-     input: [224,224,3],
-     json:"../model-zoo/mxnet/inception/Inception-BN-symbol.json",
-     params:"../model-zoo/mxnet/inception/Inception-BN-0126.params"
+var parameters = {
+     input_shape: [224,224,3],
+     def_file:"../model-zoo/mxnet/inception/Inception-BN-symbol.json",
+     params_file:"../model-zoo/mxnet/inception/Inception-BN-0126.params",
+	mean: [112,112,112]
+	
  }
 ```
 
 Returns a new Model object imported from other DL framework model.
 
-#### 3. model.export(path)
+#### 3. model.save(path)
 
 - path \<string\>
 
 Returns true if the model is successfully saved, else returns false.
+
+#### 4. model.infer(parameters)
+
+- parameters \<Object\>
+
+Return a inferred framework type name.
 
 # Class: Tensor
 
@@ -68,7 +84,7 @@ Provide a unified wrapped data Object.
 
 Returns a new Tensor object with img file wrapped in.
 
-#### 2. new Tensor(array,shape)
+#### 2. new Tensor(array[,shape])
 
 - array \<Array\>
 
@@ -98,13 +114,13 @@ The property is the array of data of tensor.
 
 ---
 
-# Cv Module
+# cv Module
 
 # Class: Image
 
 #### 1. new Image(path)
 
-- path \<string\>
+- path \<string\> | \<Buffer\>
 
 Returns a new Image object.
 
@@ -136,19 +152,45 @@ Returns a new Image object.
 
 - arr <Array>
 
-#### 4. tf.setMean(arr)
+#### 4. tf.setMean(mean)
 
-- arr <Array>
+- mean <Array> | <Buffer>
 
-#### 5. tf.setScale()
+#### 5. tf.setScale(s)
 
-# Class: VideoCapture
+- s <Number>
 
-#### 1. new VideoCapture()
+---
 
-#### 2. vc.open()
+# Class: Image
 
-#### 3. vc.read()
+#### 1. new Image(path)
 
-#### 4. vc.close()
+- path \<string\> | \<Buffer\>
+
+Returns a new Image object.
+
+#### 2. Class Method: Image.namedWindow(str)
+
+- str \<string\>
+
+#### 3. Class Method: Image.show(str,image)
+
+- str \<string\>
+
+- image \<Image\>
+
+#### 4. Class Method: Image.waitKey()
+
+#### 5. image.reshape(arr)
+
+#### 6. image.resize(arr)
+
+#### 7. image.normalize()
+
+#### 9. image.mean()
+
+#### 8. image.rectangle(arr)
+
+
 
