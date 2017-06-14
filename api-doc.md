@@ -39,10 +39,10 @@ Returns a new Model object.
 - parameters \<Object\>
 
 ```
-- input_shape \<Array\>	
-- def_file \<string\> | \<Buffer\>	
-- params_file \<string\> | \<Buffer\>
-- mean \<string\> | \<Buffer\> | \<Array\>
+- input_shape <Array\>	
+- mean <string> | <Buffer> | <Array>
+- def_file <string> | <Buffer>	
+- params_file <string> | <Buffer>
 ```
 
 - type \<string\>: "tensorflow" | "caffe" | "mxnet"
